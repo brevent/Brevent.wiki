@@ -25,7 +25,7 @@ exit
 
 It's like supersu, however, there are some restrictions:
 
-- `&` is not allowed in command
+- ~~`&` is not allowed in command~~ (Support since 2.6.8 beta)
 
   `&` will run command in background and never return, and there is no output.
 
